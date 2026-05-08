@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "mem0-memory": {
+      "command": "python",
+      "args": ["src/mem0_mcp.py"],
+      "cwd": "/path/to/agent_mem"
+    }
+  }
+}

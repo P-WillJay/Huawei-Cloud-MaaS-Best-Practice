@@ -1,0 +1,25 @@
+[project]
+name = "mem0-mcp"
+version = "0.1.0"
+description = "MCP server for agent long-term memory, powered by mem0 + OpenSearch"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = [
+    "mem0ai>=2.0.2",
+    "python-dotenv>=1.0.0",
+    "opensearch-py>=2.5.0",
+    "mcp>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+mem0-mcp = "src.mem0_mcp:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
